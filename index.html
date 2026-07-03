@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Naman Yadav — Computer Science Student</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="scroll-line" id="scrollLine"></div>
+
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#home" class="nav-mark">NY<span>/04</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active-link">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#education" class="nav-link">Education</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#achievements" class="nav-link">Achievements</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+  <section id="home" class="hero">
+    <div class="hero-inner">
+      <div class="hero-text reveal">
+        <p class="eyebrow">CS STUDENT — CHANDIGARH GROUP OF COLLEGES, JHANJERI</p>
+        <h1>Naman Yadav</h1>
+        <p class="hero-sub">Computer Science student who builds things on both sides of the wire — from stepper-motor rigs to browser interfaces.</p>
+        <p class="hero-desc">Second-year B.Tech CSE student with a foundation in data structures and C/C++, currently working through web development and applied AI. I like projects that end in something you can actually run.</p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Work</a>
+          <a href="#contact" class="btn btn-outline">Get in Touch</a>
+          <a href="resume.pdf" download class="btn btn-text">Download Resume ↓</a>
+        </div>
+      </div>
+      <div class="hero-graphic reveal" aria-hidden="true">
+        <svg viewBox="0 0 340 340" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="0.5" y="0.5" width="339" height="339" stroke="#DDD8CC"/>
+          <line x1="0" y1="85" x2="340" y2="85" stroke="#DDD8CC"/>
+          <line x1="0" y1="170" x2="340" y2="170" stroke="#DDD8CC"/>
+          <line x1="0" y1="255" x2="340" y2="255" stroke="#DDD8CC"/>
+          <line x1="85" y1="0" x2="85" y2="340" stroke="#DDD8CC"/>
+          <line x1="170" y1="0" x2="170" y2="340" stroke="#DDD8CC"/>
+          <line x1="255" y1="0" x2="255" y2="340" stroke="#DDD8CC"/>
+          <circle cx="85" cy="85" r="4" fill="#2F5233"/>
+          <circle cx="255" cy="85" r="4" fill="#1C1B18"/>
+          <circle cx="170" cy="170" r="6" fill="#2F5233"/>
+          <circle cx="85" cy="255" r="4" fill="#1C1B18"/>
+          <circle cx="255" cy="255" r="4" fill="#2F5233"/>
+          <path d="M85 85 L170 170 L255 85" stroke="#2F5233" stroke-width="1.5"/>
+          <path d="M85 255 L170 170 L255 255" stroke="#1C1B18" stroke-width="1.5"/>
+          <text x="170" y="330" text-anchor="middle" font-family="JetBrains Mono" font-size="10" fill="#6B6759">NODE.MAP — REV 04</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="section-inner about-grid">
+      <div class="section-head reveal">
+        <p class="eyebrow">01 — ABOUT</p>
+        <h2>Who I am</h2>
+      </div>
+      <div class="about-body reveal">
+        <p>I'm a Computer Science and Engineering student at Chandigarh Group of Colleges, Jhanjeri, currently in my second year. My interest in this field started with wanting to understand how things work under the hood, which is what pulled me toward both hardware projects and web development at the same time.</p>
+        <p>Most of my hands-on learning has come from building rather than reading about it — writing motion control logic for a stepper-motor-driven writing machine, putting together small full-stack style projects with vanilla JavaScript, and working through data structures and problem-solving on my own. I'm currently getting into the basics of AI, including supervised learning and neural networks, alongside continuing to sharpen my web development skills.</p>
+        <p>I care about writing code that is readable and actually finishes what it starts, rather than half-built demos. Outside of coursework, I take part in hackathons and coding competitions to keep testing what I know against real constraints.</p>
+        <ul class="meta-list">
+          <li><span>LOCATION</span>Ambala Cantt, Haryana, India</li>
+          <li><span>EMAIL</span><a href="mailto:namanyadav7777@gmail.com">namanyadav7777@gmail.com</a></li>
+          <li><span>PHONE</span>+91 7404489777</li>
+          <li><span>CURRENTLY</span>B.Tech CSE, 2024–2028</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="section section-alt">
+    <div class="section-inner">
+      <div class="section-head reveal">
+        <p class="eyebrow">02 — EDUCATION</p>
+        <h2>Academic record</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-year">2024 — 2028</div>
+          <div class="timeline-card">
+            <h3>Bachelor of Technology, Computer Science &amp; Engineering</h3>
+            <p class="timeline-sub">Chandigarh Group of Colleges, Jhanjeri</p>
+            <div class="timeline-tags">
+              <span>CGPA 8.54</span>
+              <span>In progress</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-year">2024</div>
+          <div class="timeline-card">
+            <h3>Senior Secondary Education (Class 12)</h3>
+            <p class="timeline-sub">SD Vidya School, Ambala Cantt, Haryana</p>
+            <div class="timeline-tags">
+              <span>81.20%</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item reveal">
+          <div class="timeline-year">2022</div>
+          <div class="timeline-card">
+            <h3>Secondary Education (Class 10)</h3>
+            <p class="timeline-sub">SD Vidya School, Ambala Cantt, Haryana</p>
+            <div class="timeline-tags">
+              <span>80.00%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <div class="section-inner">
+      <div class="section-head reveal">
+        <p class="eyebrow">03 — SKILLS</p>
+        <h2>What I work with</h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-panel reveal">
+          <h3>Programming</h3>
+          <ul class="chip-list">
+            <li>C++</li><li>C</li><li>Python</li><li>JavaScript</li>
+          </ul>
+        </div>
+        <div class="skill-panel reveal">
+          <h3>Web Development</h3>
+          <ul class="chip-list">
+            <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive Design</li>
+          </ul>
+        </div>
+        <div class="skill-panel reveal">
+          <h3>Concepts</h3>
+          <ul class="chip-list">
+            <li>Data Structures</li><li>OOP</li><li>Problem Solving</li>
+          </ul>
+        </div>
+        <div class="skill-panel reveal">
+          <h3>Tools</h3>
+          <ul class="chip-list">
+            <li>Git</li><li>GitHub</li><li>VS Code</li><li>Arduino IDE</li>
+          </ul>
+        </div>
+        <div class="skill-panel reveal">
+          <h3>Working On</h3>
+          <ul class="chip-list">
+            <li>Applied AI Basics</li><li>Neural Networks</li><li>Model Evaluation</li>
+          </ul>
+        </div>
+        <div class="skill-panel reveal">
+          <h3>Soft Skills</h3>
+          <ul class="chip-list">
+            <li>Communication</li><li>Teamwork</li><li>Adaptability</li><li>Time Management</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section section-alt">
+    <div class="section-inner">
+      <div class="section-head reveal">
+        <p class="eyebrow">04 — PROJECTS</p>
+        <h2>Things I've built</h2>
+      </div>
+      <div class="project-list">
+
+        <article class="project-card reveal">
+          <div class="project-top">
+            <h3>IoT-Based Smart Writing Machine</h3>
+            <span class="project-type">Hardware</span>
+          </div>
+          <p>An automated writing system that reproduces digital text or vector paths on paper using stepper-motor-driven XY gantry control. Interfaced stepper motors, a servo for pen up/down, and limit switches to a microcontroller for precise 2D motion and homing calibration.</p>
+          <div class="project-meta">
+            <div><span>STACK</span>C++ (Arduino IDE), Stepper Motors, Servo, Microcontroller</div>
+            <div><span>FOCUS</span>Motion control, coordinate mapping, command parsing</div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-top">
+            <h3>Student Record Management System</h3>
+            <span class="project-type">Software</span>
+          </div>
+          <p>A CRUD application for managing student records — add, edit, delete, and search — built with plain HTML, CSS, and JavaScript. Uses localStorage for persistence and includes form validation across all fields.</p>
+          <div class="project-meta">
+            <div><span>STACK</span>HTML5, CSS3, Vanilla JavaScript, localStorage</div>
+            <div><span>FOCUS</span>CRUD logic, data persistence, form validation</div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-top">
+            <h3>Typing Speed Test</h3>
+            <span class="project-type">Software</span>
+          </div>
+          <p>A browser-based typing test that measures words per minute and accuracy in real time, and stops automatically once the given paragraph is completed before the timer runs out.</p>
+          <div class="project-meta">
+            <div><span>STACK</span>HTML5, CSS3, Vanilla JavaScript</div>
+            <div><span>FOCUS</span>Timing logic, real-time input tracking</div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-top">
+            <h3>This Portfolio</h3>
+            <span class="project-type">Software</span>
+          </div>
+          <p>The site you're on — built from scratch with vanilla HTML, CSS, and JavaScript, no frameworks, to showcase education, skills, and project work.</p>
+          <div class="project-meta">
+            <div><span>STACK</span>HTML5, CSS3, Vanilla JavaScript</div>
+            <div><span>FOCUS</span>Layout, responsiveness, scroll interactions</div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="mini-projects">
+        <p class="mini-projects-label">MORE MINI PROJECTS — CLICK ANY TO VIEW ON GITHUB</p>
+        <div class="mini-projects-grid">
+          <a href="https://github.com/NAMANSUIII/MINI-projects" target="_blank" rel="noopener" class="mini-project">ATM Machine</a>
+          <a href="https://github.com/NAMANSUIII/MINI-projects" target="_blank" rel="noopener" class="mini-project">QR Code Generator</a>
+          <a href="https://github.com/NAMANSUIII/MINI-projects" target="_blank" rel="noopener" class="mini-project">Typing Speed Test</a>
+          <a href="https://github.com/NAMANSUIII/MINI-projects" target="_blank" rel="noopener" class="mini-project">Note Maker</a>
+          <a href="https://github.com/NAMANSUIII/MINI-projects" target="_blank" rel="noopener" class="mini-project">Dog Image Generator</a>
+          <a href="https://github.com/NAMANSUIII/MINI-projects" target="_blank" rel="noopener" class="mini-project">Student Registration</a>
+          <a href="https://github.com/NAMANSUIII/MINI-projects" target="_blank" rel="noopener" class="mini-project">To-Do List</a>
+          <a href="https://github.com/NAMANSUIII/MINI-projects" target="_blank" rel="noopener" class="mini-project">Attendance System</a>
+          <a href="https://github.com/NAMANSUIII/MINI-projects" target="_blank" rel="noopener" class="mini-project">Google Clone Website</a>
+          <a href="https://github.com/NAMANSUIII/MINI-projects" target="_blank" rel="noopener" class="mini-project">Currency Convertor</a>
+          <a href="https://github.com/NAMANSUIII/MINI-projects" target="_blank" rel="noopener" class="mini-project">Digital Clock</a>
+          <a href="https://github.com/NAMANSUIII/MINI-projects" target="_blank" rel="noopener" class="mini-project">Employee System</a>
+          <a href="https://github.com/NAMANSUIII/MINI-projects" target="_blank" rel="noopener" class="mini-project">Patient Record</a>
+          <a href="https://github.com/NAMANSUIII/MINI-projects" target="_blank" rel="noopener" class="mini-project">Joke Generator</a>
+          <a href="https://github.com/NAMANSUIII/MINI-projects" target="_blank" rel="noopener" class="mini-project">Stone Paper Game</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="achievements" class="section">
+    <div class="section-inner">
+      <div class="section-head reveal">
+        <p class="eyebrow">05 — ACHIEVEMENTS</p>
+        <h2>Milestones so far</h2>
+      </div>
+      <div class="achieve-list">
+        <div class="achieve-item reveal">
+          <p>Maintaining a CGPA of 8.54 through second year of a Computer Science and Engineering degree.</p>
+        </div>
+        <div class="achieve-item reveal">
+          <p>Solved 200+ coding problems across major platforms, building consistency in data structures and problem-solving.</p>
+        </div>
+        <div class="achieve-item reveal">
+          <p>Completed "Problem Solving Using Python — Part 1", issued by Infosys Springboard.</p>
+        </div>
+        <div class="achieve-item reveal">
+          <p>Participated in Code Katana 2.0, a coding competition organised by the college in collaboration with GeeksforGeeks.</p>
+        </div>
+        <div class="achieve-item reveal">
+          <p>Took part in multiple hackathons, building speed under time pressure and working in teams to ship working solutions.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt connect">
+    <div class="section-inner connect-grid">
+      <div class="connect-card reveal">
+        <h3>GitHub</h3>
+        <p>Code for my projects, experiments, and ongoing learning.</p>
+        <a href="https://github.com/NAMANSUIII" target="_blank" rel="noopener" class="btn btn-outline">Visit GitHub ↗</a>
+      </div>
+      <div class="connect-card reveal">
+        <h3>LinkedIn</h3>
+        <p>Updates on coursework, projects, and what I'm learning next.</p>
+        <a href="https://www.linkedin.com/in/naman-yadav-bb42a3364/" target="_blank" rel="noopener" class="btn btn-outline">Connect on LinkedIn ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="section-inner contact-grid">
+      <div class="section-head reveal">
+        <p class="eyebrow">06 — CONTACT</p>
+        <h2>Let's talk</h2>
+        <p class="contact-intro">Have a project, an opportunity, or just a question about something I've built — send a message and I'll get back to you.</p>
+        <ul class="meta-list">
+          <li><span>EMAIL</span><a href="mailto:namanyadav7777@gmail.com">namanyadav7777@gmail.com</a></li>
+          <li><span>PHONE</span>+91 7404489777</li>
+          <li><span>LOCATION</span>Ambala Cantt, Haryana, India</li>
+        </ul>
+      </div>
+      <form id="contactForm" class="contact-form reveal" novalidate>
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your full name">
+          <span class="form-error" id="nameError"></span>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="text" id="email" name="email" placeholder="you@example.com">
+          <span class="form-error" id="emailError"></span>
+        </div>
+        <div class="form-group">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message here"></textarea>
+          <span class="form-error" id="messageError"></span>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p class="form-status" id="formStatus"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-name">Naman Yadav</div>
+    <div class="footer-links">
+      <a href="mailto:namanyadav7777@gmail.com">namanyadav7777@gmail.com</a>
+      <a href="https://github.com/NAMANSUIII" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/naman-yadav-bb42a3364/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <div class="footer-copy">© 2026 Naman Yadav. All Rights Reserved.</div>
+  </div>
+</footer>
+
+<button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
